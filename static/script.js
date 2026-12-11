@@ -3,13 +3,13 @@ const productos = {
     "Hamburguesas": [
         {
             nombre: "Chicharito",
-            descripcion: "150 gr de carne seleccionada y madurada, acompañada de un pan brioche, queso cheddar, guacamole, pico y gallo, jalapeños, verduras frescas y papas de tu elección (criolla, cascos, francesa).",
+            descripcion: "150 gr de carne seleccionada y madurada, acompañada de un pan brioche, queso cheddar, guacamole, pico é gallo, jalapeños, verduras frescas y papas de tu elección (criolla, cascos, francesa).",
             precio: 27000,
             equipo: true
         },
         {
             nombre: "CR7 Cristiano Ronaldo",
-            descripcion: "150 gr de carne seleccionada y madurada, acompañada de un pan brioche, queso cheddar, salsa de 4 quesos, 2 tocineta caramelizadas, verduras frescas y papas de tu elección (criolla, cascos, francesa).",
+            descripcion: "150 gr de carne seleccionada y madurada, acompañada de un pan brioche, queso cheddar, salsa de 4 quesos, dos porciones de tocineta caramelizada, verduras frescas y papas de tu elección (criolla, cascos, francesa).",
             precio: 29000,
             equipo: true
         },
@@ -21,30 +21,30 @@ const productos = {
         },
         {
             nombre: "Tigre Falcao",
-            descripcion: "150 g de carne madurada,pan brioche, queso cheddar, 50 g de pulled pork, cebolla y tocineta caramelizada en vino tinto y miel, verduras frescas y papas a elección.",
+            descripcion: "150 gr de carne madurada, pan brioche, queso cheddar, 50 gr de pulled pork, cebolla y tocineta caramelizada en vino tinto y miel, verduras frescas y papas a elección.",
             precio: 30000,
             equipo: true
         },
         {
             nombre: "Fuera de Lugar",
-            descripcion: "150 gr de carne seleccionada y madurada, acompañada de un pan brioche, queso cheddar, tocineta, aros de cebolla. Sin olvidar nuestra exquisita salsa de la casa, verduras frescas con papas de tu elección (criolla, cascos, francesa).",
+            descripcion: "150 gr de carne seleccionada y madurada, acompañada de un pan brioche, queso cheddar, tocineta, aros de cebolla. Sin olvidar nuestra exquisita salsa de la casa (ceviche de mango), verduras frescas con papas de tu elección (criolla, cascos, francesa).",
             precio: 28000,
             equipo: true
         },
         {
-            nombre: "Caudio Pizarro",
-            descripcion: "150 g de carne madurada,pan brioche, queso cheddar, ceviche de chicharrón, cebolla morada, cilantro, aguacate y papas a elección.",
+            nombre: "Claudio Pizarro",
+            descripcion: "150 gr de carne madurada, pan brioche, queso cheddar, ceviche de chicharrón, cebolla morada, cilantro, aguacate y papas a elección.",
             precio: 31000,
             equipo: true
         },
         {
             nombre: "Smash",
-            descripcion: "Dos monedas de carne seleccionada y madurada de 75g C/u, pan brioche, queso cheddar, tocineta, cebolla crispy y papas a elección.",
+            descripcion: "Dos monedas de carne seleccionada y madurada de 75gr cada una, pan brioche, queso cheddar, tocineta, cebolla crispy y papas a elección.",
             precio: 26000,
             equipo: true
         },
         {
-            nombre: "Totemham",
+            nombre: "Tottenham",
             descripcion: "Pechuga apanada en crispy, pan brioche, ensalada coleslaw y papas a elección.",
             precio: 26000,
             equipo: true
@@ -69,7 +69,7 @@ const productos = {
         },
         {
             nombre: "Philadelphia",
-            descripcion: "150 g de carne madurada, panceta de cerdo en salmuera ahumada y confitada, queso Filadelfia, verduras frescas y papas a elección.",
+            descripcion: "150 gr de carne madurada, panceta de cerdo en salmuera ahumada y confitada, queso Filadelfia, verduras frescas y papas a elección.",
             precio: 28000,
             equipo: true
         },
@@ -81,7 +81,7 @@ const productos = {
         },
         {
             nombre: "Todo Bien",
-            descripcion: "150 gr de carne seleccionada y madurada, acompañada de un pan brioche, una rodaja de queso costeño frito, piña caramelizada de manera artesanal, suero costeño, verduras frescas y papas de tu elección (criolla, cascos, francesa).",
+            descripcion: "150 gr de carne seleccionada y madurada, acompañada de un pan brioche, una rodaja de queso criollo frito, piña caramelizada de manera artesanal, suero costeño, verduras frescas y papas de tu elección (criolla, cascos, francesa).",
             precio: 30000,
             equipo: true
         }
@@ -90,7 +90,7 @@ const productos = {
     "Menú infantil": [
         {
             nombre: "Mini",
-            descripcion: "Dos mini hamburguesas con 65 g de carne seleccionada y madurada, pan brioche, tocineta, queso cheddar, papas a elección (criolla, cascos o francesa) y gaseosa.",
+            descripcion: "Dos mini hamburguesas con 65 gr de carne seleccionada y madurada, pan brioche, tocineta, queso cheddar, papas a elección (criolla, cascos o francesa) y gaseosa.",
             precio: 29000
         },
         {
@@ -108,12 +108,12 @@ const productos = {
     "Parrilla": [
         {
             nombre: "Baby Beef - Yamal",
-            descripcion: "300 g de lomo fino de res, tierno, asado a las brasas PIRA. Acompañado de ensalada fresca y papas a elección: francesas, casco o criollas.",
+            descripcion: "300 gr de lomo fino de res, tierno, asado a las brasas PIRA. Acompañado de ensalada fresca y papas a elección: francesas, casco o criollas.",
             precio: 63000
         },
         {
             nombre: "Churrasco - Maradona",
-            descripcion: "350 g de lomo ancho de res, brasas PIRA y chimichurri ahumado, ensalada fresca y papas a elección (francesas, casco o criollas).",
+            descripcion: "350 gr de lomo ancho de res, brasas PIRA y chimichurri ahumado, ensalada fresca y papas a elección (francesas, casco o criollas).",
             precio: 57000
         },
         {
@@ -123,37 +123,37 @@ const productos = {
         },
         {
             nombre: "Lomo Salteado",
-            descripcion: "250 g de lomo fino de res al wok con tomate, cebolla roja, arroz blanco y papas a elección(francesas, casco o criollas).",
+            descripcion: "250 gr de lomo fino de res al wok con tomate, cebolla roja, arroz blanco y papas a elección (francesas, casco o criollas).",
             precio: 60000
         },
         {
             nombre: "Pechuga Gratin - Cup",
-            descripcion: "350 g de pechuga de pollo a las brasas PIRA con queso fundido, acompañado de ensalada fresca y papas a elección (francesas, casco o criollas).",
+            descripcion: "350 gr de pechuga de pollo a las brasas PIRA con queso fundido, acompañada de ensalada fresca y papas a elección (francesas, casco o criollas).",
             precio: 40000
         },
         {
             nombre: "Punta de Anca - R9 Nazario",
-            descripcion: "350 g de punta de anca a las brasas PIRA., acompañado de ensalada fresca y papas a elección (francesas, casco o criollas).",
+            descripcion: "350 gr de punta de anca a las brasas PIRA, acompañado de ensalada fresca y papas a elección (francesas, casco o criollas).",
             precio: 67000
         },
         {
             nombre: "Pechuga Ranchera - Deport",
-            descripcion: "350 g de filete de pechuga, salsa ranchera, chorizo y mazorca desgranada, acompañado de ensalada fresca y papas a elección (francesas, casco o criollas).",
+            descripcion: "350 gr de filete de pechuga, salsa ranchera, chorizo y mazorca desgranada, acompañada de ensalada fresca y papas a elección (francesas, casco o criollas).",
             precio: 47000
         },
         {
             nombre: "Tomahawk de Cerdo",
-            descripcion: "500 g de corte de cerdo con hueso, a las brasas PIRA, acompañado de ensalada fresca y papas a elección (francesas, casco o criollas).",
+            descripcion: "500 gr de corte de cerdo con hueso, a las brasas PIRA, acompañado de ensalada fresca y papas a elección (francesas, casco o criollas).",
             precio: 51000
         },
         {
             nombre: "Codito de Cerdo",
-            descripcion: "800 g de codito de cerdo de cocción lenta, piel crocante, puré de papa y demi-glace.",
+            descripcion: "800 gr de codito de cerdo de cocción lenta, piel crocante, puré de papa y demi-glace.",
             precio: 67000
         },
         {
             nombre: "Picaña de Cerdo",
-            descripcion: "350 g de picaña de cerdo premium a la parrilla, acompañado de ensalada fresca y papas a elección (francesas, casco o criollas).",
+            descripcion: "350 gr de picaña de cerdo premium a la parrilla, acompañado de ensalada fresca y papas a elección (francesas, casco o criollas).",
             precio: 49000
         },
         {
@@ -163,7 +163,7 @@ const productos = {
         },
         {
             nombre: "Filet Mignon - ZIZU",
-            descripcion: "260 g de lomo fino envuelto en tocineta, a las brasas, con demi-glace de champiñón, acompañado de ensalada fresca y papas a elección (francesas, casco o criollas).",
+            descripcion: "260 gr de lomo fino envuelto en tocineta, a las brasas, con demi-glace de champiñón, acompañado de ensalada fresca y papas a elección (francesas, casco o criollas).",
             precio: 63000
         },
         {
@@ -178,17 +178,17 @@ const productos = {
         },
         {
             nombre: "T-Bone de Res - Raphiña",
-            descripcion: "500 g de T-bone a las brasas PIRA, acompañado de ensalada fresca y papas a elección (francesas, casco o criollas).",
+            descripcion: "500 gr de T-bone a las brasas PIRA, acompañado de ensalada fresca y papas a elección (francesas, casco o criollas).",
             precio: 80000
         },
         {
             nombre: "Salmón",
-            descripcion: "350 g de lomo de salmón, acompañado de ensalada fresca y pure de papas",
+            descripcion: "350 gr de lomo de salmón, acompañado de ensalada fresca y puré de papa",
             precio: 65000
         },
         {
             nombre: "Pechuga Champiñón - League",
-            descripcion: "350 g de pechuga a las brasas con salsa de champiñones, acompañado de ensalada fresca y papas a elección (francesas, casco o criollas).",
+            descripcion: "350 gr de pechuga a las brasas con salsa de champiñones, acompañado de ensalada fresca y papas a elección (francesas, casco o criollas).",
             precio: 47000
         },
         {
@@ -219,17 +219,17 @@ const productos = {
     "Mazorcadas": [
         {
             nombre: "Mazorcada Goleadora Súper Especial",
-            descripcion: "Maíz, 100 g de carne de res, 100 g de cerdo, 100 g de pollo, 100 g de chorizo, salteado, tocineta, salsa de maíz, papa cabello de ángel y queso a elección (costeño, mozzarella o campesino).",
+            descripcion: "Maíz, 100 gr de carne de res, 100 gr de cerdo, 100 gr de pollo, 100 gr de chorizo, salteado, tocineta, salsa de maíz, papa cabello de ángel y queso a elección (costeño, mozzarella o campesino).",
             precio: 37000
         },
         {
             nombre: "Mazorcada Goleadora Especial",
-            descripcion: "Maíz, 100 g de carne de res, 100 g de pollo, salteado, tocineta, salsa de maíz, papa cabello de ángel y queso a elección (costeño, mozzarella o campesino).",
+            descripcion: "Maíz, 100 gr de carne de res, 100 gr de pollo, salteado, tocineta, salsa de maíz, papa cabello de ángel y queso a elección (costeño, mozzarella o campesino).",
             precio: 26000
         },
         {
             nombre: "Mazorcada Vegetariana - Juego Limpio",
-            descripcion: "Maíz, 100 g de champiñones, 100 g de zucchini, salteado, salsa de maíz, papa cabello de ángel,  y queso a elección (costeño, mozzarella o campesino).",
+            descripcion: "Maíz, 100 gr de champiñones, 100 gr de zucchini, salteado, salsa de maíz, papa cabello de ángel y queso a elección (costeño, mozzarella o campesino).",
             precio: 22000
         }
     ],
@@ -255,7 +255,7 @@ const productos = {
             equipo: true
         },
         {
-            nombre: "Mbappe",
+            nombre: "Mbappé",
             descripcion: "Pan brioche, mozzarella, salchicha americana, trozos de pollo con champiñones en bechamel, parmesano y papas.",
             precio: 28000,
             equipo: true
@@ -283,23 +283,31 @@ const productos = {
         },
         {
             nombre: "Salchipapa Monterrey",
-            descripcion: "Papas a la francesa, salchicha, chicharrón, platano maduro, pico de gallo y guacamole.",
+            descripcion: "Papas a la francesa, salchicha, chicharrón, plátano maduro, pico de gallo y guacamole.",
             precio: 38000
         }
     ],
 
     "Bebidas": [
-        { nombre: "Jugo en agua", descripcion: "", precio: 9000 },
-        { nombre: "Juego en leche", descripcion: "", precio: 11000 },
-        { nombre: "Malteadas", descripcion: "", precio: 17000 },
-        { nombre: "Limonada mango biche", descripcion: "", precio: 12000 },
+        { nombre: "Jugo en agua", descripcion: "(Guanábana, fresa, maracuyá, mora, lulo, mango", precio: 9000 },
+        { nombre: "Jugo en leche", descripcion: "(Guanábana, fresa, maracuyá, mora, lulo, mango", precio: 11000 },
+        { nombre: "Malteadas", descripcion: "(Vainilla, Oreo, frutos rojos, frutos amarillos)", precio: 17000 },
+        { nombre: "Limonada de mango biche", descripcion: "", precio: 12000 },
         { nombre: "Limonada natural", descripcion: "", precio: 8000 },
-        { nombre: "Limonada coco", descripcion: "", precio: 12000 },
+        { nombre: "Limonada de coco", descripcion: "", precio: 12000 },
         { nombre: "Limonada cerezada", descripcion: "", precio: 12000 },
         { nombre: "Soda de frutos rojos", descripcion: "", precio: 15000 },
         { nombre: "Soda de frutos amarillos", descripcion: "", precio: 15000 },
         { nombre: "Gaseosa", descripcion: "", precio: 6500 }
     ],
+
+    "Cervezas": [
+        { nombre: "Corona", descripcion: "", precio: 10000 },
+        { nombre: "Budweiser", descripcion: "", precio: 8000 },
+        { nombre: "Stella Artois", descripcion: "", precio: 12000 },
+        { nombre: "Club Colombia", descripcion: "(Roja o dorada)", precio: 8000 }
+    ],
+
 
     "Adiciones": [
         { nombre: "Tocineta", descripcion: "Adición extra.", precio: 5000 },
