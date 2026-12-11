@@ -234,26 +234,31 @@ footer span {
 }
 
 
-
 /* Accesos flotantes: WhatsApp, Maps e Instagram */
 
 .accesos-flotantes {
-    position: fixed;
-    right: 18px;
+    position: fixed !important;
+    right: 16px !important;
+    left: auto !important;
     bottom: calc(90px + env(safe-area-inset-bottom, 0px));
     z-index: 2000;
 
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 13px;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 12px;
+
+    width: fit-content !important;
+    height: auto !important;
 
     pointer-events: none;
 }
 
 .acceso-flotante {
-    width: 52px;
-    height: 52px;
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
     border-radius: 50%;
 
     display: flex;
@@ -270,13 +275,12 @@ footer span {
 }
 
 .acceso-flotante svg {
-    width: 28px;
-    height: 28px;
+    width: 27px;
+    height: 27px;
 }
 
 .acceso-flotante:hover {
     transform: scale(1.08);
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
 }
 
 /* WhatsApp */
@@ -287,12 +291,7 @@ footer span {
 }
 
 /* Google Maps */
-.acceso-flotante.maps {
-    background: rgba(255, 255, 255, 0.88);
-    border: 2px solid rgba(255, 255, 255, 0.65);
-}
-
-/* Instagram */
+.acceso-flotante.maps,
 .acceso-flotante.instagram {
     background: rgba(255, 255, 255, 0.88);
     border: 2px solid rgba(255, 255, 255, 0.65);
@@ -301,23 +300,4 @@ footer span {
 .acceso-flotante:focus-visible {
     outline: 3px solid var(--naranja);
     outline-offset: 4px;
-}
-
-/* Ajustes para móviles */
-@media (max-width: 600px) {
-    .accesos-flotantes {
-        right: 16px;
-        bottom: calc(90px + env(safe-area-inset-bottom, 0px));
-        gap: 12px;
-    }
-
-    .acceso-flotante {
-        width: 50px;
-        height: 50px;
-    }
-
-    .acceso-flotante svg {
-        width: 27px;
-        height: 27px;
-    }
 }
