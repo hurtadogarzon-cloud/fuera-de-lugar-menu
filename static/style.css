@@ -258,6 +258,7 @@ footer span {
 .acceso-flotante {
     width: 50px;
     height: 50px;
+    box-sizing: border-box;
     flex-shrink: 0;
     border-radius: 50%;
 
@@ -290,14 +291,29 @@ footer span {
     border: 2px solid rgba(255, 255, 255, 0.65);
 }
 
-/* Google Maps */
+/* Google Maps e Instagram */
 .acceso-flotante.maps,
 .acceso-flotante.instagram {
     background: rgba(255, 255, 255, 0.88);
     border: 2px solid rgba(255, 255, 255, 0.65);
 }
 
+/* Logo de Instagram */
+.acceso-flotante.instagram {
+    overflow: hidden;
+}
+
+.acceso-flotante.instagram img {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+    border-radius: 50%;
+    display: block;
+}
+
+/* Accesibilidad */
 .acceso-flotante:focus-visible {
     outline: 3px solid var(--naranja);
     outline-offset: 4px;
 }
+
