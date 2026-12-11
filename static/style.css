@@ -237,20 +237,20 @@ footer span {
 /* Accesos flotantes: WhatsApp, Maps e Instagram */
 
 .accesos-flotantes {
-    position: fixed !important;
-    right: 16px !important;
-    left: auto !important;
+    position: fixed;
+    right: 16px;
+    left: auto;
     bottom: calc(90px + env(safe-area-inset-bottom, 0px));
     z-index: 2000;
 
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    justify-content: flex-end !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
     gap: 12px;
 
-    width: fit-content !important;
-    height: auto !important;
+    width: 50px;
+    height: auto;
 
     pointer-events: none;
 }
@@ -258,57 +258,69 @@ footer span {
 .acceso-flotante {
     width: 50px;
     height: 50px;
-    box-sizing: border-box;
-    flex-shrink: 0;
-    border-radius: 50%;
+    min-width: 50px;
+    min-height: 50px;
+    flex: 0 0 50px;
 
     display: flex;
     justify-content: center;
     align-items: center;
 
+    box-sizing: border-box;
+    border-radius: 50%;
+    overflow: hidden;
+
     pointer-events: auto;
 
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.30);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    transition: transform 0.2s ease;
 }
 
+/* Iconos SVG */
 .acceso-flotante svg {
+    display: block;
     width: 27px;
     height: 27px;
-}
-
-.acceso-flotante:hover {
-    transform: scale(1.08);
+    min-width: 27px;
+    min-height: 27px;
+    max-width: 27px;
+    max-height: 27px;
+    flex: 0 0 27px;
 }
 
 /* WhatsApp */
 .acceso-flotante.whatsapp {
-    background: rgba(22, 163, 74, 0.88);
+    background: #16a34a;
     color: #FFFFFF;
     border: 2px solid rgba(255, 255, 255, 0.65);
 }
 
-/* Google Maps e Instagram */
-.acceso-flotante.maps,
-.acceso-flotante.instagram {
-    background: rgba(255, 255, 255, 0.88);
+/* Google Maps */
+.acceso-flotante.maps {
+    background: #FFFFFF;
     border: 2px solid rgba(255, 255, 255, 0.65);
 }
 
-/* Logo de Instagram */
+/* Instagram */
 .acceso-flotante.instagram {
+    background: #FFFFFF;
+    border: 2px solid rgba(255, 255, 255, 0.65);
     overflow: hidden;
 }
 
 .acceso-flotante.instagram img {
+    display: block;
     width: 44px;
     height: 44px;
+    max-width: 44px;
+    max-height: 44px;
     object-fit: contain;
-    border-radius: 50%;
-    display: block;
+    flex-shrink: 0;
+}
+
+/* Efecto al pasar el cursor */
+.acceso-flotante:hover {
+    transform: scale(1.08);
 }
 
 /* Accesibilidad */
@@ -316,4 +328,7 @@ footer span {
     outline: 3px solid var(--naranja);
     outline-offset: 4px;
 }
+
+
+
 
